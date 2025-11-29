@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>قائمة المقرئين</title>
+
+  <!-- CSS خارجي -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav>
+    <div class="brand">قرآننا — المقرؤون</div>
+    <div class="nav-links">
+      <a href="#">تسجيل دخول</a>
+      <a href="#">تبرعات</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header>
+      <h1>قائمة المقرئين</h1>
+      <p>استمعي لقراءك المفضَّلين — اضغطي على أي صورة لفتح صفحة القارئ.</p>
+    </header>
+
+    <div class="controls">
+      <div class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M21 21l-4.35-4.35" stroke="#0f1f1d" stroke-width="1.6" stroke-linecap="round"></path>
+          <circle cx="11" cy="11" r="6" stroke="#0f1f1d" stroke-width="1.6"></circle>
+        </svg>
+        <input id="searchInput" type="search" placeholder="ابحثي عن المقرئ">
+      </div>
+
+      <button id="modeToggle" class="toggle-btn">الوضع الليلي</button>
+
+      <div class="hint">المجموع: <strong id="count">21</strong></div>
+    </div>
+
+
+    <section class="reciters" id="recitersList">
+
+      <!-- 1 -->
+      <div class="card" data-name="الحصري" data-link="الحصري.htm" tabindex="0" role="link" aria-label="الشيخ الحصري">
+        <img src="/img/download.jpeg" alt="الشيخ الحصري">
+        <div class="name">الشيخ الحصري</div>
+      </div>
+
+      <!-- 2 -->
+      <div class="card" data-name="محمد رفعت" data-link="الشيخ محمد رافعت.htm" tabindex="0" role="link" aria-label="الشيخ محمد رفعت">
+        <img src="/img/download (1).jpeg" alt="الشيخ محمد رفعت">
+        <div class="name">الشيخ محمد رفعت</div>
+      </div>
+
+      <!-- 3 -->
+      <div class="card" data-name="أبو الوفا الصعيدي" data-link="الشيخ ابو الوفا الصعيدي.htm" tabindex="0" role="link" aria-label="أبو الوفا الصعيدي">
+        <img src="/img/download (2).jpeg" alt="أبو الوفا الصعيدي">
+        <div class="name">الشيخ أبو الوفا الصعيدي</div>
+      </div>
+
+      <!-- 4 -->
+      <div class="card" data-name="محمد جبريل" data-link="الشيخ محمد جبريل.htm" tabindex="0" role="link" aria-label="الشيخ محمد جبريل">
+        <img src="/img/download (3).jpeg" alt="الشيخ محمد جبريل">
+        <div class="name">الشيخ محمد جبريل</div>
+      </div>
+
+      <!-- 5 -->
+      <div class="card" data-name="فارس عباد" data-link="فارس عباد.htm" tabindex="0" role="link" aria-label="الشيخ فارس عباد">
+        <img src="/img/download (4).jpeg" alt="فارس عباد">
+        <div class="name">الشيخ فارس عباد</div>
+      </div>
+
+      <!-- 6 -->
+      <div class="card" data-name="المشتاوي" data-link="المشتاوي.htm" tabindex="0" role="link" aria-label="الشيخ المشتاوي">
+        <img src="/img/download (5).jpeg" alt="المشتاوي">
+        <div class="name">الشيخ المشتاوي</div>
+      </div>
+
+      <!-- 7 -->
+      <div class="card" data-name="عبد الباسط عبد الصمد" data-link="الشيخ عبد الباسط عبد الصمد.htm" tabindex="0" role="link" aria-label="عبد الباسط عبد الصمد">
+        <img src="/img/download (6).jpeg" alt="عبد الباسط عبد الصمد">
+        <div class="name">الشيخ عبد الباسط عبد الصمد</div>
+      </div>
+
+      <!-- 8 -->
+      <div class="card" data-name="الطبلاوي" data-link="الطبلاوي.htm" tabindex="0" role="link" aria-label="الشيخ الطبلاوي">
+        <img src="/img/download (7).jpeg" alt="الطبلاوي">
+        <div class="name">الشيخ الطبلاوي</div>
+      </div>
+
+      <!-- 9 -->
+      <div class="card" data-name="ياسر الدسوقي" data-link="ياسر الدسوقي.htm" tabindex="0" role="link" aria-label="ياسر الدسوقي">
+        <img src="/img/download (8).jpeg" alt="ياسر الدسوقي">
+        <div class="name">الشيخ ياسر الدسوقي</div>
+      </div>
+
+      <!-- 10 -->
+      <div class="card" data-name="السديسي" data-link="عبد لرحمن السديسي.htm" tabindex="0" role="link" aria-label="الشيخ السديسي">
+        <img src="/img/download (10).jpeg" alt="السديسي">
+        <div class="name">الشيخ السديسي</div>
+      </div>
+
+      <!-- 11 -->
+      <div class="card" data-name="ماهر المعيقلي" data-link="ماهر العقيلي.htm" tabindex="0" role="link" aria-label="ماهر المعيقلي">
+        <img src="/img/download (9).jpeg" alt="ماهر المعيقلي">
+        <div class="name">الشيخ ماهر المعيقلي</div>
+      </div>
+
+      <!-- 12 -->
+      <div class="card" data-name="مشاري راشد" data-link="مشاري بن راشد.htm" tabindex="0" role="link" aria-label="مشاري راشد">
+        <img src="/img/download (11).jpeg" alt="مشاري راشد">
+        <div class="name">الشيخ مشاري راشد</div>
+      </div>
+
+      <!-- 13 -->
+      <div class="card" data-name="العيون الكوشي" data-link="العيون الكوشي.htm" tabindex="0" role="link" aria-label="العيون الكوشي">
+        <img src="/img/كوشي.jpeg" alt="العيون الكوشي">
+        <div class="name">الشيخ العيون الكوشي</div>
+      </div>
+
+      <!-- 14 -->
+      <div class="card" data-name="سعود الشريم" data-link="سعود الشريم.htm" tabindex="0" role="link" aria-label="سعود الشريم">
+        <img src="/img/download (13).jpeg" alt="سعود الشريم">
+        <div class="name">الشيخ سعود الشريم</div>
+      </div>
+
+      <!-- 15 -->
+      <div class="card" data-name="عمر القزابري" data-link="عمر القزابري.htm" tabindex="0" role="link" aria-label="عمر القزابري">
+        <img src="/img/download (14).jpeg" alt="عمر القزابري">
+        <div class="name">الشيخ عمر القزابري</div>
+      </div>
+
+      <!-- 16 -->
+      <div class="card" data-name="أبو العيون شعيشع" data-link="ابو العيون شعيشع.htm" tabindex="0" role="link" aria-label="أبو العيون شعيشع">
+        <img src="/img/download (15).jpeg" alt="أبو العيون شعيشع">
+        <div class="name">الشيخ أبو العيون شعيشع</div>
+      </div>
+
+      <!-- 17 -->
+      <div class="card" data-name="يوسف أبكر" data-link="يوسف ابكر.htm" tabindex="0" role="link" aria-label="يوسف أبكر">
+        <img src="/img/download (16).jpeg" alt="يوسف أبكر">
+        <div class="name">الشيخ يوسف أبكر</div>
+      </div>
+
+      <!-- 18 -->
+      <div class="card" data-name="رشيد القليب" data-link="رشيد القليب.htm" tabindex="0" role="link" aria-label="رشيد القليب">
+        <img src="/img/download (17).jpeg" alt="رشيد القليب">
+        <div class="name">الشيخ رشيد القليب</div>
+      </div>
+
+      <!-- 19 -->
+      <div class="card" data-name="محمد أيوب" data-link="محمد ايوب.htm" tabindex="0" role="link" aria-label="محمد أيوب">
+        <img src="/img/download (18).jpeg" alt="محمد أيوب">
+        <div class="name">الشيخ محمد أيوب</div>
+      </div>
+
+      <!-- 20 -->
+      <div class="card" data-name="أحمد العجمي" data-link="احمد العجمي.htm" tabindex="0" role="link" aria-label="أحمد العجمي">
+        <img src="/img/download (19).jpeg" alt="أحمد العجمي">
+        <div class="name">الشيخ أحمد العجمي</div>
+      </div>
+
+      <!-- 21 -->
+      <div class="card" data-name="عبدالله خياط" data-link="عبدالله خياط.htm" tabindex="0" role="link" aria-label="عبدالله خياط">
+        <img src="/img/download (20).jpeg" alt="عبدالله خياط">
+        <div class="name">الشيخ عبدالله خياط</div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>جميع الحقوق محفوظة © 2025 — صممت بواسطة نور</footer>
+
+  <script>
+    // ترحيب بسيط
+    window.addEventListener('load', () => {
+      setTimeout(()=> {
+        alert('مرحباً بك في موقع المقرئين — اضغطي على أي صورة لفتح صفحة القارئ الخاصة به 🌿');
+      }, 400);
+    });
+
+    // عناصر
+    const cards = Array.from(document.querySelectorAll('.card'));
+    const searchInput = document.getElementById('searchInput');
+    const countEl = document.getElementById('count');
+    const modeToggle = document.getElementById('modeToggle');
+
+    // تحديث عدد المقرئين المعروضين
+    function updateCount() {
+      const visible = cards.filter(c => c.style.display !== 'none').length;
+      countEl.textContent = visible;
+    }
+
+    // بحث تفاعلي
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      for (let c of cards) {
+        const name = c.dataset.name.toLowerCase();
+        c.style.display = name.includes(q) ? '' : 'none';
+      }
+      updateCount();
+    });
+
+    // فتح صفحة القارئ عند الضغط (دعم الكيبورد Enter أيضاً)
+    for (let c of cards) {
+      const link = c.dataset.link;
+      c.addEventListener('click', () => {
+        // توجه لصفحة القارئ
+        window.location.href = link;
+      });
+      c.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          window.location.href = link;
+        }
+      });
+    }
+
+    // تبديل الوضع الليلي
+    function setDarkMode(on){
+      document.documentElement.classList.toggle('dark', on);
+      modeToggle.textContent = on ? 'الوضع النهاري' : 'الوضع الليلي';
+      modeToggle.setAttribute('aria-pressed', on ? 'true' : 'false');
+      // حفظ الاختيار محليًا
+      try { localStorage.setItem('quran_dark', on ? '1' : '0'); } catch(e){}
+    }
+    // قراءة الخيار من localStorage
+    try {
+      const saved = localStorage.getItem('quran_dark');
+      if (saved === '1') setDarkMode(true);
+    } catch(e){}
+
+    modeToggle.addEventListener('click', () => {
+      setDarkMode(!document.documentElement.classList.contains('dark'));
+    });
+
+    // تحديث العدد الابتدائي
+    updateCount();
+  </script>
+</body>
+</html>

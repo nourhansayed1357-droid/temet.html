@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ✅ النافبار -->
+  <div class="navbar">
+    <div class="links">
+      <a href="index.html">الرئيسية</a>
+      <a href="من نحن .htm">من نحن</a>
+    </div>
+
+    <h2 class="title">القرآن الكريم</h2>
+
+    <button id="menuBtn" class="menu-btn">☰</button>
+  </div>
+
+  <!-- ✅ المحتوى -->
+  <main class="contact">
+    <h1>تواصل معنا</h1>
+    <p>يسعدنا تواصلك معنا، يمكنك إرسال رسالة عبر النموذج التالي:</p>
+
+    <form id="contactForm">
+      <label for="name">الاسم:</label>
+      <input type="text" id="name" required>
+
+      <label for="email">البريد الإلكتروني:</label>
+      <input type="email" id="email" required>
+
+      <label for="message">الرسالة:</label>
+      <textarea id="message" rows="5" required></textarea>
+
+      <button type="submit">إرسال</button>
+    </form>
+
+    <div id="formMessage" class="hidden">✅ تم إرسال رسالتك بنجاح!</div>
+  </main>
+
+  <!-- ✅ الشريط الجانبي -->
+  <div class="sidebar" id="sidebar">
+    <button class="close-btn" id="closeBtn">❌</button>
+    <a href="index.html">الرئيسية</a>
+    <a href="تواصل .htm" class="active">تواصل معنا</a>
+    <a href="من نحن.htm">من نحن</a>
+  </div>
+
+  <!-- ✅ الفوتر -->
+  <footer>
+    <p>© 2025 موقع تلاوات القرآن الكريم</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
